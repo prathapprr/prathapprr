@@ -2,7 +2,7 @@
 
 **AI Engineer (Entry-Level)** based in Bengaluru, India.
 B.E. in Artificial Intelligence & Machine Learning — Dayananda Sagar
-Academy of Technology and Management (VTU), 2026 · CGPA 8.43/10
+Academy of Technology and Management (VTU), 2026 · CGPA 8.39/10
 
 Seeking entry-level AI Engineer roles in Bengaluru.
 
