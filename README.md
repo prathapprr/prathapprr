@@ -1,73 +1,44 @@
-<p align="center">
-  <img src="https://github.com/prathapprr/prathapprr/blob/main/github-header-image.png" alt="Welcome to My GitHub Profile" />
-</p>
+# Hi, I'm Prathap R
 
-<h1 align="center">👋 Hi, I'm Prathap!</h1>  
+**AI Engineer (Entry-Level)** based in Bengaluru, India.
+B.E. in Artificial Intelligence & Machine Learning — Dayananda Sagar
+Academy of Technology and Management (VTU), 2026 · CGPA 8.43/10
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&color=0078D7&center=true&width=500&lines=Engineering+Student+%7C+AIML+Specialist;Passionate+about+AI+%26+ML;Building+Impactful+Solutions" alt="Typing Animation">
-</p>
+Currently working as an **AI Data Associate at Flexio** (Aug 2026 – Present),
+working on data annotation, dataset quality audits, and QA metrics.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=prathapprr&style=flat-square&color=brightgreen" alt="Profile Views" />
-</p>
+## Featured projects
 
----
+- **Hybrid LSTM-GRU Stock Market Prediction with Risk Management** —
+  PyTorch LSTM-GRU forecasting with RSI/MACD features, VaR (95%) and
+  drawdown risk metrics, FastAPI backend (`/train`, `/predict`) and a
+  React frontend. Data via yfinance.
+  → https://github.com/prathapprr/Hybrid-Deep-Learning-Model-for-Stock-Market-Prediction-with-Risk-Management
+- **RAG Document Q&A Bot** — LangChain + ChromaDB retrieval pipeline
+  (all-MiniLM-L6-v2 embeddings, recursive chunking), Llama-3.1-8B via
+  DeepInfra, Streamlit UI. Built for an Associate AI Developer evaluation.
+  → https://github.com/prathapprr/upwork_rag_bot
+- **Credit Underwriting** — Credit risk models (Logistic Regression,
+  Random Forest, Gradient Boosting) with a Flask REST API and chatbot
+  interface. Infosys Springboard internship project.
+  → https://github.com/prathapprr/Credit_Underwriting
+- **Food Waste Optimization** — Scikit-learn prediction model with a
+  Streamlit app for food wastage analysis. Collaborative team project.
+  → https://github.com/prathapprr/food-waste-optimization
 
-🎓 **Engineering Student** | **Artificial Intelligence & Machine Learning (AIML)**  
-🌍 **Bengaluru, India**  
+## Tech I work with
 
-I'm a third-year engineering student with a strong passion for AI, Machine Learning, and software development. I enjoy transforming innovative ideas into meaningful and impactful solutions.
+Python · PyTorch · Scikit-learn · Pandas · NumPy · LangChain ·
+ChromaDB · Sentence-Transformers · FastAPI · Flask · React · Streamlit ·
+Git / GitHub · Matplotlib
 
----
+## Publication
 
-## 🔧 Skills  
+Hybrid Deep Learning Model for Stock Market Prediction with Risk
+Management — accepted in Springer Lecture Notes in Networks and
+Systems (LNNS), Vol. 2097 (ICDLAI 2025).
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/-Java-007396?logo=java&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/-HTML-E34F26?logo=html5&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/-CSS-1572B6?logo=css3&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/-NumPy-013243?logo=numpy&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/-Pandas-150458?logo=pandas&logoColor=white&style=flat-square" />
-  <img src="https://img.shields.io/badge/-Matplotlib-11557C?logo=plotly&logoColor=white&style=flat-square" />
-</p>
+## Contact
 
----
-
-## 🏆 Certifications  
-
-- 🌟 **AI Predictive Models for Credit Underwriting** (Infosys Springboard)  
-- 🔐 **Foundations of Cybersecurity**  
-- 📡 **Networking Basics**  
-- 🤖 **Generative AI and GPT-3 for Developers**  
-
----
-
-## 🚀 Featured Project  
-
-[🌌 **Orrery Web App**](https://siddarammanur656.github.io/neon-orrery/)  
-
----
-
-## 📬 Connect with Me  
-
-<p align="center">
-  <a href="mailto:prathapy150@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://github.com/prathapprr">
-    <img src="https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/prathap-r-2192442a3/">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?logo=linkedin&logoColor=white&style=for-the-badge" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=34D058&center=true&width=1000&lines=Let's+Build+Something+Amazing+Together!" alt="Footer Typing Animation" />
-</p>
-
-⭐️ *"Innovating for a smarter future!"*
+- LinkedIn: https://www.linkedin.com/in/prathap-r-2192442a3
+- Email: prathapy150@gmail.com
