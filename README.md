@@ -4,8 +4,7 @@
 B.E. in Artificial Intelligence & Machine Learning — Dayananda Sagar
 Academy of Technology and Management (VTU), 2026 · CGPA 8.43/10
 
-Currently working as an **AI Data Associate at Flexio** (Aug 2026 – Present),
-working on data annotation, dataset quality audits, and QA metrics.
+Seeking entry-level AI Engineer roles in Bengaluru.
 
 ## Featured projects
 
